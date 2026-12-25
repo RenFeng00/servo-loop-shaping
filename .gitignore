@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.csv
+*.txt
+!requirements.txt
+*.json
+*.log
+*.zip
+*.dll
+*.lib
+*.exe
+*.png
+data/
+acquisitions/
+outputs/
